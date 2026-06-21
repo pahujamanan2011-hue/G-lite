@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Lite Results: {{ query }}</title>
+</head>
+<body style="font-family: sans-serif; padding: 20px; max-width: 800px; margin: auto;">
+    <h2><a href="/">← G-Lite</a> Search Results for: <i>{{ query }}</i></h2>
+    <hr>
+    {% for result in results %}
+        <div style="margin-bottom: 25px;">
+            <h3>{{ result.title }}</h3>
+            <a href="/view?url={{ result.url }}" style="color: blue; text-decoration: underline;">Open in Text-Only Mode</a> 
+            <br>
+            <small style="color: green;">Original: {{ result.url }}</small>
+        </div>
+    {% endfor %}
+</body>
+</html>

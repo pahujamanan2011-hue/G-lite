@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Lite View</title>
+</head>
+<body style="font-family: serif; line-height: 1.6; padding: 20px; max-width: 700px; margin: auto; background: #fdfdfd; color: #111;">
+    <div style="background: #eee; padding: 10px; margin-bottom: 20px; font-family: sans-serif;">
+        <strong>G-Lite Proxy Mode Active</strong> | Stripped all JS, CSS, and Media. <br>
+        Viewing: <a href="{{ url }}" target="_blank">{{ url }}</a> | <a href="/">Back to Search</a>
+    </div>
+    <hr>
+    <div>
+        {{ content|safe }}
+    </div>
+</body>
+</html>
